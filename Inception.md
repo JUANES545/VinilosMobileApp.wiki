@@ -1,5 +1,3 @@
-# Inception
-
 ## Equipo
 - **Miembros del Equipo:**
   - Persona 1 - Rol
