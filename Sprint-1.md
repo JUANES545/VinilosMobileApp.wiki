@@ -4,8 +4,8 @@
 - Implementar y probar HU01 y HU02.
 
 ## Progreso
-- HU01: 
-- HU02: 
+- HU01: Pendiente
+- HU02: Pendiente
 
 ## Retrospectiva
 - Lo que funcionó bien: [detalles]
