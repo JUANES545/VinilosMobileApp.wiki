@@ -5,7 +5,7 @@
 ## Progreso
 - HU03: Pendiente
 - HU04: Pendiente
-- HU05: Pendiente
+- HU07: Pendiente
 
 ## Retrospectiva
 - Lo que funcionó bien: [detalles]
