@@ -6,7 +6,7 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
 - [Sprint 1](https://github.com/JUANES545/VinilosMobileApp/wiki/Sprint-1)
 - [Sprint 2](https://github.com/JUANES545/VinilosMobileApp/wiki/Sprint-2)
 - [Sprint 3](https://github.com/JUANES545/VinilosMobileApp/wiki/Sprint-3)
-- [Recursos y Enlaces](https://github.com/JUANES545/VinilosMobileApp/wiki/‐Recursos-y-Enlaces-)
+- [Recursos y Enlaces](https://github.com/JUANES545/VinilosMobileApp/wiki/‐Recursos-y-Enlaces‐)
 
 ## Reuniones de equipo
 
