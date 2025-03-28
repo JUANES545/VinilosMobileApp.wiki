@@ -1,9 +1,12 @@
 ## Equipo
 - **Miembros del Equipo:**
-  - Jazmin Natalia Cordoba Puerto - Scrum Master
-  - Juan Esteban Mejía Isaza - Product Owner 
-  - Natalia Arandio - Developer
-  - Miguel Alejandro Gómez Alarcon - Developer
+
+| Integrante                   | **Rol**            |
+|---------------------------------------|----------------|
+| Jazmin Natalia Cordoba Puerto         | **Scrum Master**   |
+| Juan Esteban Mejía Isaza              | **Product Owner**  |
+| Natalia Arandio                       | **Developer**      |
+| Miguel Alejandro Gómez Alarcon        | **Developer**      |
 
 - **Horario de Reuniones:**
   - Lunes de 8:00 a 9:00 p.m. (GMT-5)
@@ -21,9 +24,8 @@
 
 - **Asignación de Iteraciones:**
   - Sprint 1: HU01, HU02
-  - Sprint 2: HU03, HU04, HU05
-  - Sprint 3: HU06, HU07, HU08
+  - Sprint 2: HU03, HU04, HU07
+  - Sprint 3: HU09, HU10, HU15
 
 ## Prototipo UX/UI
-- [Enlace al prototipo navegable](#)
-- Descripción del diseño de interfaz
+- [Figma prototipo navegable](#)
