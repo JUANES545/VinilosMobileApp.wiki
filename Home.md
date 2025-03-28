@@ -12,3 +12,6 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
 
 [Daily 1](https://youtu.be/XYCmXR0k9j8)
 
+## [Backlog del proyecto](https://github.com/users/JUANES545/projects/2/views/1)
+
+
