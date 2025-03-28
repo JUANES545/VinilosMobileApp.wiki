@@ -20,7 +20,7 @@
   - Las reuniones se realizarán luego de las 5:30 PM para que no interfiera con los horarios laborales de cada uno de los integrantes.
 
 ## Backlog
-  - [Tablero dede tareas del proyecto](https://github.com/users/JUANES545/projects/2/views/1)
+  - [Tablero de tareas del proyecto](https://github.com/users/JUANES545/projects/2/views/1)
 
 - **Asignación de Iteraciones:**
   - Sprint 1: HU01, HU02
