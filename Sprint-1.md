@@ -1,4 +1,4 @@
-# Sprint 1
+
 
 ## Objetivos
 - Implementar y probar HU01 y HU02.
