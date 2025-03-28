@@ -1,2 +1,13 @@
-Introducción al proyecto y objetivos principales.
-Enlace al repositorio.
+# Bienvenido a la Wiki de Vinilos (Mobile)
+
+Bienvenido al proyecto de desarrollo de la aplicación móvil de Vinilos. Aquí encontrarás toda la información necesaria para entender la estructura, el progreso y los objetivos del proyecto.
+
+- [Inception](./Inception.md)
+- [Sprint 1](./Sprint1.md)
+- [Sprint 2](./Sprint2.md)
+- [Sprint 3](./Sprint3.md)
+- [Recursos y Enlaces](./RecursosEnlaces.md)
+
+### Introducción
+
+Este proyecto tiene como objetivo desarrollar una aplicación móvil para navegar y gestionar catálogos de vinilos basada en la versión web existente.
