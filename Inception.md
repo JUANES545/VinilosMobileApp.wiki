@@ -6,12 +6,15 @@
   - Persona 4 - Rol
 
 - **Horario de Reuniones:**
-  - Lunes de 10:00 a 11:00 a.m. (GMT-5)
+  - Lunes de 8:00 a 9:00 p.m. (GMT-5)
+  - Jueves de 8:00 a 9:00 p.m. (GMT-5)
 
-- **Reglas de Trabajo:**
-  - Comunicación abierta y regular
-  - Cumplimiento de los plazos
-  - Participación activa de todos los miembros
+- **Metodología de Trabajo:**
+  - Se realizarán dos sesiones a la semana de 15 min (Daily) para ver avances del proyecto
+  - Los canales de comunicación se realizarán principalmente por grupo de vía whatsapp y slack
+  - Las reuniones se programaron un día fijo a la semana exceptuando si alguno de los integrantes no puede asistir dado este caso se moverá.
+  - Las tareas se gestionan por medio de un tablero (Puede ser jira o en github)
+  - Las reuniones se realizarán luego de las 5:30 PM para que no interfiera con los horarios laborales de cada uno de los integrantes.
 
 ## Backlog
 - **Historias de Usuario:**
@@ -24,13 +27,6 @@
   - Sprint 2: HU03, HU04, HU05
   - Sprint 3: HU06, HU07, HU08
 
-## Tablero del Proyecto
-- Configuración de columnas: ToDo, Diseño, Implementación, Integración, Pruebas, Done
-- Uso para asignación y seguimiento de tareas
-
 ## Prototipo UX/UI
 - [Enlace al prototipo navegable](#)
 - Descripción del diseño de interfaz
-
-## Documentación y Comentarios
-- Retroalimentación recibida y acciones tomadas
