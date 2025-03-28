@@ -24,10 +24,6 @@
   - Sprint 2: HU03, HU04, HU05
   - Sprint 3: HU06, HU07, HU08
 
-## Reuniones de equipo
-
-[Daily 1](https://youtu.be/XYCmXR0k9j8)
-
 ## Prototipo UX/UI
 - [Enlace al prototipo navegable](#)
 - Descripción del diseño de interfaz
