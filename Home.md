@@ -6,7 +6,7 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de Vinilos. Aquí 
 - [Sprint 1](./Sprint-1.md)
 - [Sprint 2](./Sprint-2.md)
 - [Sprint 3](./Sprint-3.md)
-- [Recursos y Enlaces](./RecursosEnlaces.md)
+- [Recursos y Enlaces](./Recursos-y-Enlaces.md)
 
 ### Introducción
 
