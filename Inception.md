@@ -17,10 +17,6 @@
   - Las reuniones se realizarán luego de las 5:30 PM para que no interfiera con los horarios laborales de cada uno de los integrantes.
 
 ## Backlog
-- **Historias de Usuario:**
-  - HU01: Consultar catálogo de álbumes - 3 puntos
-  - HU02: Consultar la información detallada de un álbum - 5 puntos
-  - ...
 
 - **Asignación de Iteraciones:**
   - Sprint 1: HU01, HU02
