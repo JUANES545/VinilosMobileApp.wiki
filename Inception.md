@@ -1,9 +1,9 @@
 ## Equipo
 - **Miembros del Equipo:**
-  - Persona 1 - Rol
-  - Persona 2 - Rol
-  - Persona 3 - Rol
-  - Persona 4 - Rol
+  - Jazmin Natalia Cordoba Puerto - Scrum Master
+  - Juan Esteban Mejía Isaza - Product Owner 
+  - Natalia Arandio - Developer
+  - Miguel Alejandro Gómez Alarcon - Developer
 
 - **Horario de Reuniones:**
   - Lunes de 8:00 a 9:00 p.m. (GMT-5)
