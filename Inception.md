@@ -5,7 +5,7 @@
 |---------------------------------------|----------------|
 | Jazmin Natalia Cordoba Puerto         | **Scrum Master**   |
 | Juan Esteban Mejía Isaza              | **Product Owner**  |
-| Natalia Arandio                       | **Developer**      |
+| Angie Natalia Arandio Niño                       | **Developer**      |
 | Miguel Alejandro Gómez Alarcon        | **Developer**      |
 
 - **Horario de Reuniones:**
