@@ -1,1 +1,2 @@
-Welcome to the VinilosMobileApp wiki!
+Introducción al proyecto y objetivos principales.
+Enlace al repositorio.
