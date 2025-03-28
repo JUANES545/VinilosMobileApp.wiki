@@ -1,6 +1,6 @@
 # Bienvenido a la Wiki de Vinilos (Mobile)
 
-Bienvenido al proyecto de desarrollo de la aplicación móvil de Vinilos. Aquí encontrarás toda la información necesaria para entender la estructura, el progreso y los objetivos del proyecto.
+Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aquí encontrarás toda la información necesaria para entender la estructura, el progreso y los objetivos del proyecto.
 
 - [Inception](./Inception)
 - [Sprint 1](./wiki/Sprint-1)
