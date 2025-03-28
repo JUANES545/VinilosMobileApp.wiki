@@ -3,9 +3,9 @@
 Bienvenido al proyecto de desarrollo de la aplicación móvil de Vinilos. Aquí encontrarás toda la información necesaria para entender la estructura, el progreso y los objetivos del proyecto.
 
 - [Inception](./Inception.md)
-- [Sprint 1](./Sprint1.md)
-- [Sprint 2](./Sprint2.md)
-- [Sprint 3](./Sprint3.md)
+- [Sprint 1](./Sprint-1.md)
+- [Sprint 2](./Sprint-2.md)
+- [Sprint 3](./Sprint-3.md)
 - [Recursos y Enlaces](./RecursosEnlaces.md)
 
 ### Introducción
