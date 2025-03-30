@@ -20,8 +20,7 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
   - [Tablero dede tareas del proyecto](https://github.com/users/JUANES545/projects/2/views/1)
 
 ## Acuerdos de trabajo en el equipo
-  - [Acuerdo de trabajo en equipo]([Acuerdos de trabajo.pdf](https://github.com/user-attachments/files/19527863/Acuerdos.de.trabajo.pdf)
-)
+  - [Acuerdos de trabajo](https://github.com/user-attachments/files/19527863/Acuerdos.de.trabajo.pdf)
 
 
 
