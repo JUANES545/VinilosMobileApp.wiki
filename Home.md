@@ -12,16 +12,6 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
 
 [Reunion Semana 1](https://youtu.be/XYCmXR0k9j8)
 
-## Backlog
-  - [Backlog del producto](https://github.com/JUANES545/VinilosMobileApp/wiki/Backlog-de-producto)
-
-
-## Tablero de tareas
-  - [Tablero dede tareas del proyecto](https://github.com/users/JUANES545/projects/2/views/1)
-
-## Acuerdos de trabajo en el equipo
-  - [Acuerdos de trabajo](https://github.com/user-attachments/files/19527863/Acuerdos.de.trabajo.pdf)
-
 
 
 
