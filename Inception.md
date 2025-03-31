@@ -33,3 +33,5 @@
 
 ## Prototipo UX/UI
 - [Figma prototipo navegable](#)
+
+## [Reunion Semana 1](https://youtu.be/XYCmXR0k9j8)
