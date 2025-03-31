@@ -32,6 +32,7 @@
   - Sprint 3: HU09, HU10, HU15
 
 ## Prototipo UX/UI
-- [Figma prototipo navegable](https://www.figma.com/design/cgFWg6fxe9sElbXQGroTwB/VinilosMobileApp?node-id=0-1&t=KHSHWuRWouU4l3FH-1)
+- [Figma](https://www.figma.com/design/cgFWg6fxe9sElbXQGroTwB/VinilosMobileApp?node-id=0-1&t=KHSHWuRWouU4l3FH-1)
+- [Prototipo Navegable](https://www.figma.com/proto/cgFWg6fxe9sElbXQGroTwB/VinilosMobileApp?node-id=5-4&p=f&t=pCPnYJgSKBnbUc94-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A4&show-proto-sidebar=1)
 
 ## [Reunion Semana 1](https://youtu.be/XYCmXR0k9j8)
