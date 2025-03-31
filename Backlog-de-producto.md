@@ -4,8 +4,8 @@ Este documento contiene la descripción del backlog de producto con su prioridad
 
 | 🆔 HU | 🏷️ Nombre|  📄 Descripción | 🔥 Prioridad | 🎯 Puntos |
 |-------|--------------|--------------|-------------|---------|
-| HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catalogo de los álbumes para escoger los que más me interesan ||🔴 Alta    | 5 |
-| HU02 |Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él  ||🟡 Media  | 3 |
+| HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catalogo de los álbumes para escoger los que más me interesan |🔴 Alta | 5 |
+| HU02 |Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él  |🟡 Media  | 3 |
 | HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesen |🔴 Alta | 5 |
 | HU04 | Consultar información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |🟡 Media  | 5 |
 | HU05 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado|🔴 Alta | 8 |
