@@ -10,7 +10,11 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
 
 ## Reuniones de equipo
 
-[Reunion Semana 1](https://youtu.be/XYCmXR0k9j8)
+- [Reunion Semana 1](https://youtu.be/XYCmXR0k9j8)
+
+- [Reunion Semana 2 ](https://github.com/user-attachments/files/19619930/ACTA.DE.REUNION.pdf)
+
+
 
 
 
