@@ -8,6 +8,9 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
 - [Sprint 3](https://github.com/JUANES545/VinilosMobileApp/wiki/Sprint-3)
 - [Recursos y Enlaces](https://github.com/JUANES545/VinilosMobileApp/wiki/‐Recursos-y-Enlaces‐)
 
+## APK
+A continuación proporcionamos el siguiente [APK](#) para la instalación de la aplicación.
+
 ## Reuniones de equipo
 
 - [Reunión Semana 1](https://youtu.be/XYCmXR0k9j8)
