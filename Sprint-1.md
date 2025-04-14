@@ -7,6 +7,8 @@
 - HU01: Completa
 - HU07: Completa
 
+## [Documentación de arquitectura](https://github.com/JUANES545/VinilosMobileApp/wiki/Documentaci%C3%B3n-de-Arquitectura-%E2%80%90-VinilosMobileApp)
+
 ## Retrospectiva
 
 [Retrospectiva Star Fish en Miro](https://miro.com/welcomeonboard/ekxlYzZiS1l6NytnZnRJbUh4VmNsaWZJMW1nUC9uWUo2dXFia2h5MVdUSDNhMGdIVEJrNXBmbEhjcnJ5NmhGUnNsdzdqNll3REh1VVBoems0Rm1neW5NVFdZN3NKMms2ZFdjZ1lGWWhKcFpRQmhLVlJ1MzBlZkE4WWlVb3orODd3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=886680674312)
