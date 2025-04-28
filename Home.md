@@ -19,6 +19,8 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 - [Reunión Semana 3](https://youtu.be/V44a37nkE9I)
 
+-[Reunión Semana 4](https://github.com/user-attachments/files/19619930/ACTA.DE.REUNION.pdf)
+
 - [Retrospectiva](https://youtu.be/OmsT-a6j4Q0)
 
 
