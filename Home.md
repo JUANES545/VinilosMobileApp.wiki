@@ -24,7 +24,11 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 - [Retrospectiva](https://youtu.be/OmsT-a6j4Q0)
 
 
+## Estrategia de pruebas
 
+- [Estrategia de pruebas](https://github.com/user-attachments/files/19934145/Estrategia.de.pruebas.android.pdf)
+
+- [Resultados]
 
 
 
