@@ -28,7 +28,8 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 - [Estrategia de pruebas](https://github.com/user-attachments/files/19934145/Estrategia.de.pruebas.android.pdf)
 
-- [Resultados]
+- [Resultado de pruebas](https://github.com/user-attachments/files/19934217/Resultado.de.pruebas.pdf)
+
 
 
 
