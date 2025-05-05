@@ -21,6 +21,9 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 - [Reunión Semana 4](https://github.com/user-attachments/files/19934118/bitacora.semana.4.android.pdf)
 
+- [Reunion Semana 5](https://github.com/user-attachments/files/20030730/ACTA.DE.REUNION.DE.DESARROLLO.DE.Movil.pdf)
+
+
 - [Retrospectiva](https://youtu.be/OmsT-a6j4Q0)
 
 
