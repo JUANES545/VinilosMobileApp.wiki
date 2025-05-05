@@ -12,4 +12,5 @@ Este documento contiene la descripción del backlog de producto con su prioridad
 | HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión|🔵 Baja | 3 |
 | HU10 | Agregar artista favoritos | Como coleccionista quiero agregar mis artistas favortitos para que los demás usuarios conozcan mis gustos musicales|🟡 Media | 5 |
 | HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información|🔴 Alta | 8 |
+| HU16 | Crear Artista| Como coleccionista quiero agregar un artista para poder darle continuidad a las Hu relacionadas al artista|🔴 Alta | 8 |
 
