@@ -24,7 +24,9 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 - [Reunion Semana 5](https://github.com/user-attachments/files/20030730/ACTA.DE.REUNION.DE.DESARROLLO.DE.Movil.pdf)
 
 
-- [Retrospectiva](https://youtu.be/OmsT-a6j4Q0)
+- [Retrospectiva 1](https://youtu.be/OmsT-a6j4Q0)
+
+- [Retrospectiva 2](https://github.com/user-attachments/files/20031014/ACTA.DE.RETROSPECTIVA.pdf)
 
 
 ## Estrategia de pruebas
