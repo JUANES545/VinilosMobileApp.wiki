@@ -32,6 +32,10 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 - [Retrospectiva 2](https://github.com/user-attachments/files/20031014/ACTA.DE.RETROSPECTIVA.pdf)
 
 
+## Reflexiones SPRINT 1
+
+
+
 ## Estrategia de pruebas
 
 - [Estrategia de pruebas](https://github.com/user-attachments/files/19934145/Estrategia.de.pruebas.android.pdf)
