@@ -32,7 +32,8 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 - [Retrospectiva 2](https://github.com/user-attachments/files/20031014/ACTA.DE.RETROSPECTIVA.pdf)
 
 
-## Reflexiones SPRINT 1
+## SPRINT 1
+[Reflexión de sprint 1](https://github.com/user-attachments/files/20148569/Reflexion.de.sprint.1.pdf)
 
 
 
