@@ -34,6 +34,7 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 ## SPRINT 1
 [Reflexión de sprint 1](https://github.com/user-attachments/files/20148569/Reflexion.de.sprint.1.pdf)
+[BurnDownChart Spint 1](https://github.com/user-attachments/files/20148715/BurnDownChart.Spint.1.pdf)
 
 
 
