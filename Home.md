@@ -23,8 +23,7 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 - [Reunion Semana 5](https://github.com/user-attachments/files/20030730/ACTA.DE.REUNION.DE.DESARROLLO.DE.Movil.pdf)
 
-- [Reunion Semana 6](https://github.com/user-attachments/files/20148423/Acta.de.Reunion.semana.6.pdf)
-
+- [Reunion Semana 6](https://github.com/user-attachments/files/20153279/acta.semana.6.android.pdf)
 
 
 - [Retrospectiva 1](https://youtu.be/OmsT-a6j4Q0)
