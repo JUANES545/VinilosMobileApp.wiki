@@ -36,7 +36,10 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 -[BurnDownChart Spint 1](https://github.com/user-attachments/files/20148715/BurnDownChart.Spint.1.pdf)
 
+## SPRINT 1
+-[Reflexión de sprint 2]()
 
+-[BurnDownChart Spint 2](https://github.com/user-attachments/assets/220ebaf0-f0cc-4a5e-bed9-afabf132a3a0)
 
 ## Estrategia de pruebas
 
