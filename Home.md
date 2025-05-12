@@ -45,6 +45,10 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 - [Resultado de pruebas](https://github.com/user-attachments/files/19934217/Resultado.de.pruebas.pdf)
 
 
+## Detalle de las microoptimizaciones
+
+- [Documento](https://github.com/JUANES545/VinilosMobileApp/wiki/Micro-optimizaciones-en-VinilosMobileApp) detalle de las micro optimizaciones realizadas en el proyecto
+
 
 
 
