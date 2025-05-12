@@ -49,6 +49,9 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 - [Documento](https://github.com/JUANES545/VinilosMobileApp/wiki/Micro-optimizaciones-en-VinilosMobileApp) detalle de las micro optimizaciones realizadas en el proyecto
 
+## Reporte de perfilamineto de la APP
+- A continuación se proporciona el [reporte](https://uniandes-my.sharepoint.com/:b:/g/personal/je_mejiai1_uniandes_edu_co/EUt8hFU9K1tAsQ1nZvbYOsoBwWQEYbuq1pa6yAIdiSt5IA?e=a6WXgb) y analisis de los resultados obtenidos con el Perfilamiento
+
 
 
 
