@@ -25,6 +25,8 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 - [Reunion Semana 6](https://github.com/user-attachments/files/20153279/acta.semana.6.android.pdf)
 
+- [Reunion Semana 7](https://github.com/user-attachments/files/20275550/Acta.Reunion.Semana.7.pdf)
+
 
 - [Retrospectiva 1](https://youtu.be/OmsT-a6j4Q0)
 
