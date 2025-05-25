@@ -27,6 +27,9 @@ A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/V
 
 - [Reunion Semana 7](https://github.com/user-attachments/files/20277160/acta_reunion.pdf)
 
+- [Reunion Semana 8](https://github.com/user-attachments/files/20432548/ACTA.DE.REUNION.8.pdf)
+
+
 - [Retrospectiva 1](https://youtu.be/OmsT-a6j4Q0)
 
 - [Retrospectiva 2](https://github.com/user-attachments/files/20031014/ACTA.DE.RETROSPECTIVA.pdf)
