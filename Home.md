@@ -12,7 +12,7 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
 A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/VinilosMobileApp/releases/download/5.0/VinilosMobileApp.apk) para la instalación de la aplicación.
 
 
-## 👉[¡¡ENTREGA FINAL!!](https://github.com/JUANES545/VinilosMobileApp/wiki/Sprint-3)👈
+## 👉👉[¡¡ENTREGA FINAL!!](https://github.com/JUANES545/VinilosMobileApp/wiki/Sprint-3)👈👈
 
 ## Reuniones de equipo
 
