@@ -29,3 +29,15 @@
   - Optimizar accesibilidad  
 - Informe de [perfilamiento con las HUs de esta iteración](https://uniandes-my.sharepoint.com/:b:/g/personal/je_mejiai1_uniandes_edu_co/EcH-N9S-tVlAnttUdhaj9t4BWT-r2bOlUvT-kPANr2s9PQ?e=jOfm0C).  
 - [Documentación de arquitectura actualizada](https://github.com/JUANES545/VinilosMobileApp/wiki/Documentaci%C3%B3n-de-Arquitectura-%E2%80%90-VinilosMobileApp).
+
+## Pruebas
+
+[Estrategia de pruebas android.pdf](https://github.com/user-attachments/files/20435086/Estrategia.de.pruebas.android.pdf)
+[Informe de Resultados de la Estrategia de Pruebas](https://github.com/user-attachments/files/20435080/Informe.de.Resultados.de.la.Estrategia.de.Pruebas.pdf)
+
+
+
+
+
+
+
