@@ -14,6 +14,9 @@
 ## Resultados
 - **APK final:** [Descargar VinilosMobileApp.apk](https://github.com/JUANES545/VinilosMobileApp/releases/download/5.0/VinilosMobileApp.apk)
 
+
+***
+
 ## ¿Qué se desarrolló en esta iteración?
 - El código fuente está en la **[rama principal](https://github.com/JUANES545/VinilosMobileApp)** del repositorio.
 - Actas de las reuniones de equipo:
