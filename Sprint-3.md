@@ -32,8 +32,8 @@
 
 ## Pruebas
 
-[Estrategia de pruebas android.pdf](https://github.com/user-attachments/files/20435086/Estrategia.de.pruebas.android.pdf)
-[Informe de Resultados de la Estrategia de Pruebas](https://github.com/user-attachments/files/20435080/Informe.de.Resultados.de.la.Estrategia.de.Pruebas.pdf)
+- [Estrategia de pruebas android.pdf](https://github.com/user-attachments/files/20435086/Estrategia.de.pruebas.android.pdf)
+- [Informe de Resultados de la Estrategia de Pruebas](https://github.com/user-attachments/files/20435080/Informe.de.Resultados.de.la.Estrategia.de.Pruebas.pdf)
 
 
 
