@@ -9,7 +9,7 @@ Bienvenido al proyecto de desarrollo de la aplicación móvil de **Vinilos**. Aq
 - [Recursos y Enlaces](https://github.com/JUANES545/VinilosMobileApp/wiki/‐Recursos-y-Enlaces‐)
 
 ## 🍷 APK
-A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/VinilosMobileApp/releases/download/1.0.0/VinilosMobileApp.apk) para la instalación de la aplicación.
+A continuación proporcionamos el siguiente [APK](https://github.com/JUANES545/VinilosMobileApp/releases/download/5.0/VinilosMobileApp.apk) para la instalación de la aplicación.
 
 ## Reuniones de equipo
 
